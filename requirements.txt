@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+opencv-python
+pytesseract
+pillow
+numpy
+pandas
+scikit-learn
+streamlit
+requests
+kagglehub[pandas-datasets]
+tqdm
+joblib
+python-multipart
+plotly
+rapidfuzz
